@@ -1,0 +1,744 @@
+{
+  "RJ45": {
+    "code": "RJ45",
+    "description": {
+      "ar": "منفذ نحاسي مع شهادة الرابط",
+      "en": "Copper permanent link and optical backbone"
+    },
+    "unit": "ea",
+    "price": 95,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SWITCH": {
+    "code": "SWITCH",
+    "description": {
+      "ar": "مبدّل وصول مُدار يدعم PoE",
+      "en": "Managed PoE access switch, 24 ports"
+    },
+    "unit": "ea",
+    "price": 2450,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "AP": {
+    "code": "AP",
+    "description": {
+      "ar": "نقطة وصول مدعومة بتغذية PoE",
+      "en": "Managed wireless access point"
+    },
+    "unit": "ea",
+    "price": 680,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "CAM": {
+    "code": "CAM",
+    "description": {
+      "ar": "كاميرا IP بدقة وعدسة قابلة للاختيار",
+      "en": "Fixed IP PoE camera with specified lens"
+    },
+    "unit": "ea",
+    "price": 490,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ACS": {
+    "code": "ACS",
+    "description": {
+      "ar": "طقم باب مُراقب وسلوك آمن معتمد",
+      "en": "Monitored door set: reader, lock, exit, contact and emergency release as applicable"
+    },
+    "unit": "ea",
+    "price": 1560,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "PIR": {
+    "code": "PIR",
+    "description": {
+      "ar": "كاشف داخلي مع منطقة تخريب",
+      "en": "Monitored intrusion sensor with tamper"
+    },
+    "unit": "ea",
+    "price": 260,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SD": {
+    "code": "SD",
+    "description": {
+      "ar": "كاشف دخان معنون مع اختيار كواشف خاصة عند الحاجة",
+      "en": "Addressable detector allowance and compatible bases"
+    },
+    "unit": "ea",
+    "price": 175,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SPK": {
+    "code": "SPK",
+    "description": {
+      "ar": "سماعة موزعة مع استطاعة وقابلية مراقبة حسب النظام",
+      "en": "Distributed speaker with specified tap and monitored line where required"
+    },
+    "unit": "ea",
+    "price": 155,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "STB": {
+    "code": "STB",
+    "description": {
+      "ar": "نقطة خدمة أو مستقبل IPTV",
+      "en": "IPTV service termination / receiver"
+    },
+    "unit": "ea",
+    "price": 315,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "TV": {
+    "code": "TV",
+    "description": {
+      "ar": "مأخذ تلفزيوني مع قياس الإشارة",
+      "en": "TV outlet and associated RF distribution"
+    },
+    "unit": "ea",
+    "price": 130,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "PHONE": {
+    "code": "PHONE",
+    "description": {
+      "ar": "هاتف IP مع نقل صوت مجزّأ",
+      "en": "IP phone endpoint and voice feature allowance"
+    },
+    "unit": "ea",
+    "price": 275,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "INTERCOM": {
+    "code": "INTERCOM",
+    "description": {
+      "ar": "محطة باب صوتية/مرئية",
+      "en": "Intercom entrance station with protected release"
+    },
+    "unit": "ea",
+    "price": 420,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "NC": {
+    "code": "NC",
+    "description": {
+      "ar": "محطة سرير مع زر استحمام وفق المخطط",
+      "en": "Patient call station and wet-area pull station as scoped"
+    },
+    "unit": "ea",
+    "price": 780,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "GRMS": {
+    "code": "GRMS",
+    "description": {
+      "ar": "متحكم غرفة مع واجهات الإشغال والتكييف",
+      "en": "Guest room controller with occupancy and HVAC interfaces"
+    },
+    "unit": "ea",
+    "price": 970,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SMART": {
+    "code": "SMART",
+    "description": {
+      "ar": "وحدة تحكم غرفة سكنية",
+      "en": "Lighting, scene and dry-contact interface allowance"
+    },
+    "unit": "ea",
+    "price": 625,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SNS": {
+    "code": "SNS",
+    "description": {
+      "ar": "مخصص نقطة مراقبة أو تحكم",
+      "en": "BMS point integration and verification"
+    },
+    "unit": "ea",
+    "price": 435,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ANPR": {
+    "code": "ANPR",
+    "description": {
+      "ar": "مسار موقف بقارئ لوحة وحاجز وحساس",
+      "en": "ANPR lane, barrier, safety loop and controller allowances"
+    },
+    "unit": "ea",
+    "price": 8900,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "PER": {
+    "code": "PER",
+    "description": {
+      "ar": "حساس منطقة محيطية وتصنيف مقطع",
+      "en": "Monitored perimeter segment sensor"
+    },
+    "unit": "ea",
+    "price": 980,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "DAS": {
+    "code": "DAS",
+    "description": {
+      "ar": "مخصص نقطة هوائي تغطية داخلية",
+      "en": "DAS antenna point and RF distribution allowance"
+    },
+    "unit": "ea",
+    "price": 510,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "CLK": {
+    "code": "CLK",
+    "description": {
+      "ar": "ساعة شبكية قابلة للمزامنة",
+      "en": "Network-synchronised clock endpoint"
+    },
+    "unit": "ea",
+    "price": 220,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "AV": {
+    "code": "AV",
+    "description": {
+      "ar": "طقم صوت وصورة لفراغ متعدد الوسائط",
+      "en": "Meeting/assembly AV terminal and control allowance"
+    },
+    "unit": "ea",
+    "price": 5100,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "DCIM": {
+    "code": "DCIM",
+    "description": {
+      "ar": "نقطة مراقبة رف وإدارة أصول",
+      "en": "DCIM rack monitoring point and licence allowance"
+    },
+    "unit": "ea",
+    "price": 345,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "METER": {
+    "code": "METER",
+    "description": {
+      "ar": "نقطة مراقبة كهربائية قابلة للمعايرة",
+      "en": "Electrical monitoring point and metering integration"
+    },
+    "unit": "ea",
+    "price": 790,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "LEAK": {
+    "code": "LEAK",
+    "description": {
+      "ar": "منطقة كشف تسرب محددة الموقع",
+      "en": "Leak monitoring zone with locating controller"
+    },
+    "unit": "ea",
+    "price": 710,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ASD": {
+    "code": "ASD",
+    "description": {
+      "ar": "مخصص مسار أخذ عينات هواء مع تصميم المصنع",
+      "en": "Aspirating detection pipe and monitoring allowance"
+    },
+    "unit": "ea",
+    "price": 1950,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ENV": {
+    "code": "ENV",
+    "description": {
+      "ar": "حساس حرارة ورطوبة لرف أو صف",
+      "en": "Rack inlet/environment sensor point"
+    },
+    "unit": "ea",
+    "price": 205,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "RACK": {
+    "code": "RACK",
+    "description": {
+      "ar": "رف وملحقات احتواء الممر",
+      "en": "Cabinet and aisle containment allowance"
+    },
+    "unit": "ea",
+    "price": 3750,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "GAS-IF": {
+    "code": "GAS-IF",
+    "description": {
+      "ar": "واجهة مراقبة وإطلاق خاضعة للاعتماد",
+      "en": "Monitored suppression interface allowance"
+    },
+    "unit": "ea",
+    "price": 1290,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "IND-SW": {
+    "code": "IND-SW",
+    "description": {
+      "ar": "عقدة شبكة صناعية معزولة",
+      "en": "Industrial Ethernet switch/interface point"
+    },
+    "unit": "ea",
+    "price": 1280,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "GD": {
+    "code": "GD",
+    "description": {
+      "ar": "نقطة ربط كاشف غاز معتمد",
+      "en": "Gas detection monitored input allowance"
+    },
+    "unit": "ea",
+    "price": 1590,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SCADA": {
+    "code": "SCADA",
+    "description": {
+      "ar": "ربط نقطة مراقبة صناعية مع تحديد الصلاحية",
+      "en": "SCADA read-only interface point allowance"
+    },
+    "unit": "ea",
+    "price": 290,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "EX": {
+    "code": "EX",
+    "description": {
+      "ar": "مخصص دراسة واعتماد معدات المنطقة المصنّفة",
+      "en": "Hazardous-area certification review allowance"
+    },
+    "unit": "ea",
+    "price": 460,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "CBS": {
+    "code": "CBS",
+    "description": {
+      "ar": "واجهة إشراف دائرة إنارة الطوارئ",
+      "en": "Central battery circuit supervision allowance"
+    },
+    "unit": "ea",
+    "price": 510,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "BOND": {
+    "code": "BOND",
+    "description": {
+      "ar": "نقطة ربط أرضي ومقياس استمرارية",
+      "en": "Equipotential bonding point and termination"
+    },
+    "unit": "ea",
+    "price": 195,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SPD": {
+    "code": "SPD",
+    "description": {
+      "ar": "واجهة مراجعة الحماية من الارتفاعات العابرة",
+      "en": "SPD condition point and protection coordination review"
+    },
+    "unit": "ea",
+    "price": 365,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "CAT6-M": {
+    "code": "CAT6-M",
+    "description": {
+      "ar": "كابل نحاس Cat 6",
+      "en": "Cat 6 U/UTP solid copper cable"
+    },
+    "unit": "m",
+    "price": 2.8,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "FIBRE": {
+    "code": "FIBRE",
+    "description": {
+      "ar": "كابل ألياف OS2",
+      "en": "OS2 fibre backbone allowance"
+    },
+    "unit": "m",
+    "price": 12,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "PP": {
+    "code": "PP",
+    "description": {
+      "ar": "لوحة توصيل 24 منفذًا",
+      "en": "24 port patch panel"
+    },
+    "unit": "ea",
+    "price": 225,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "NVR": {
+    "code": "NVR",
+    "description": {
+      "ar": "مسجل فيديو مع مراجعة السعة",
+      "en": "Recorder base allowance · size ingest and channels"
+    },
+    "unit": "ea",
+    "price": 4100,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "HDD": {
+    "code": "HDD",
+    "description": {
+      "ar": "قرص تسجيل 10 TB",
+      "en": "Surveillance 10 TB disk budget allowance"
+    },
+    "unit": "ea",
+    "price": 870,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "TRAY": {
+    "code": "TRAY",
+    "description": {
+      "ar": "مخصص مسارات كوابل",
+      "en": "Cable containment allowance"
+    },
+    "unit": "m",
+    "price": 43,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ACSCTL": {
+    "code": "ACSCTL",
+    "description": {
+      "ar": "متحكم أبواب",
+      "en": "Four-door controller budget allowance"
+    },
+    "unit": "ea",
+    "price": 960,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "FACP": {
+    "code": "FACP",
+    "description": {
+      "ar": "لوحة حريق معنونة",
+      "en": "Addressable fire panel allowance"
+    },
+    "unit": "ea",
+    "price": 7600,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "MCP": {
+    "code": "MCP",
+    "description": {
+      "ar": "كاسر زجاج معنون",
+      "en": "Manual call point"
+    },
+    "unit": "ea",
+    "price": 130,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "SND": {
+    "code": "SND",
+    "description": {
+      "ar": "جهاز إخطار سمعي/ضوئي",
+      "en": "Alarm notification point allowance"
+    },
+    "unit": "ea",
+    "price": 135,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "ISO": {
+    "code": "ISO",
+    "description": {
+      "ar": "عازل حلقة",
+      "en": "SLC isolator allowance"
+    },
+    "unit": "ea",
+    "price": 155,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "AMP": {
+    "code": "AMP",
+    "description": {
+      "ar": "مضخم صوت",
+      "en": "Amplifier allowance with power calculation"
+    },
+    "unit": "ea",
+    "price": 2480,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "UPS": {
+    "code": "UPS",
+    "description": {
+      "ar": "مخصص UPS 10 kVA",
+      "en": "10 kVA UPS allowance for ICT use"
+    },
+    "unit": "ea",
+    "price": 14600,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "LABOUR": {
+    "code": "LABOUR",
+    "description": {
+      "ar": "ساعات تركيب",
+      "en": "Installation labour"
+    },
+    "unit": "h",
+    "price": 65,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "PROGRAM": {
+    "code": "PROGRAM",
+    "description": {
+      "ar": "ساعات برمجة وتكامل",
+      "en": "Programming and integration"
+    },
+    "unit": "h",
+    "price": 175,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "TEST": {
+    "code": "TEST",
+    "description": {
+      "ar": "ساعات اختبار وتشغيل",
+      "en": "Testing and commissioning"
+    },
+    "unit": "h",
+    "price": 145,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "TRAIN": {
+    "code": "TRAIN",
+    "description": {
+      "ar": "ساعات تدريب",
+      "en": "Operator training"
+    },
+    "unit": "h",
+    "price": 180,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  },
+  "WARRANTY": {
+    "code": "WARRANTY",
+    "description": {
+      "ar": "مخصص ضمان ممتد",
+      "en": "Optional extended warranty allowance"
+    },
+    "unit": "ea",
+    "price": 160,
+    "currency": "SAR",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    }
+  }
+}

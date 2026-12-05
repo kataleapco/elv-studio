@@ -1,0 +1,425 @@
+{
+  "deskM2": {
+    "value": 10,
+    "unit": "m²/workstation",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "officeOutlets": {
+    "value": 2,
+    "unit": "outlets/workstation",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "guestOutlets": {
+    "value": 2,
+    "unit": "outlets/key",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "homeOutlets": {
+    "value": 1,
+    "unit": "outlet/bedroom",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "livingOutlets": {
+    "value": 2,
+    "unit": "outlets/living room",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "linkMax": {
+    "value": 90,
+    "unit": "m",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "channelMax": {
+    "value": 100,
+    "unit": "m",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "patchM": {
+    "value": 10,
+    "unit": "m",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "areaAP": {
+    "value": 150,
+    "unit": "m²/AP",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "warehouseAP": {
+    "value": 650,
+    "unit": "m²/AP",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "usersAP": {
+    "value": 30,
+    "unit": "users/AP",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "corridorM": {
+    "value": 25,
+    "unit": "m/camera",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "parkingCameraM2": {
+    "value": 280,
+    "unit": "m²/camera",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "perimeterM": {
+    "value": 35,
+    "unit": "m/zone",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "fireSpacing": {
+    "value": 9.1,
+    "unit": "m",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "smokeCorner": {
+    "value": 0.7,
+    "unit": "× S",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "audibility": {
+    "value": 15,
+    "unit": "dBA above ambient",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "alarmMinutes": {
+    "value": 5,
+    "unit": "min",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "voiceAlarmMinutes": {
+    "value": 15,
+    "unit": "min",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "standbyHours": {
+    "value": 24,
+    "unit": "h",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "callPointTravel": {
+    "value": 61,
+    "unit": "m · verify adopted edition, obstructions and route",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "voiceAngle": {
+    "value": 90,
+    "unit": "°",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "listenerH": {
+    "value": 1.2,
+    "unit": "m",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "tapW": {
+    "value": 3,
+    "unit": "W",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "reserve": {
+    "value": 20,
+    "unit": "%",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "retention": {
+    "value": 30,
+    "unit": "d",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "bitrate": {
+    "value": 4,
+    "unit": "Mbps/camera",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "cameraFov": {
+    "value": 90,
+    "unit": "°",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "cameraPx": {
+    "value": 1920,
+    "unit": "px",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "sti": {
+    "value": 0.5,
+    "unit": "STI",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "controllerDoors": {
+    "value": 4,
+    "unit": "doors/controller",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "patchPorts": {
+    "value": 24,
+    "unit": "ports",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "rackRU": {
+    "value": 42,
+    "unit": "RU",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "rackFill": {
+    "value": 65,
+    "unit": "%",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "supplyV": {
+    "value": 230,
+    "unit": "V L-N",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "lineV": {
+    "value": 400,
+    "unit": "V L-L",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "frequency": {
+    "value": 60,
+    "unit": "Hz",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "pue": {
+    "value": 1.5,
+    "unit": "ratio",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "roomTempMin": {
+    "value": 18,
+    "unit": "°C",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "roomTempMax": {
+    "value": 27,
+    "unit": "°C",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "spares": {
+    "value": 5,
+    "unit": "%",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "contingency": {
+    "value": 8,
+    "unit": "%",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "profit": {
+    "value": 10,
+    "unit": "%",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "amc": {
+    "value": 4,
+    "unit": "%/year",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "duty": {
+    "value": 1,
+    "unit": "fraction",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "rfSNR": {
+    "value": 25,
+    "unit": "dB",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "rfRSSI": {
+    "value": -67,
+    "unit": "dBm",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  }
+}

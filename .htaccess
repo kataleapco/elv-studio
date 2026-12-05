@@ -1,0 +1,14 @@
+# Hostinger / Apache: correct MIME types and caching for KataLeap ELV Studio
+AddType text/javascript .js
+AddType image/webp .webp
+AddDefaultCharset utf-8
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  <FilesMatch "\.(html|js|css)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(tools|tests)/ - [F,L]
+</IfModule>

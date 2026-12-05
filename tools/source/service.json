@@ -1,0 +1,120 @@
+{
+  "warrantyMonths": {
+    "value": 12,
+    "unit": "months",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "dlpMonths": {
+    "value": 12,
+    "unit": "months",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "cablingWarrantyYears": {
+    "value": 20,
+    "unit": "years · manufacturer programme conditional",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "editable": true
+  },
+  "sla": [
+    {
+      "id": "P1",
+      "ar": "خدمة حرجة متوقفة",
+      "en": "Critical service unavailable",
+      "responseH": 0.25,
+      "resolveH": 4,
+      "availability": 99.95,
+      "hours": "24/7",
+      "escalation": "Duty engineer → duty manager → owner",
+      "penaltyPercent": 2,
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      }
+    },
+    {
+      "id": "P2",
+      "ar": "أثر تشغيلي كبير",
+      "en": "Major degradation",
+      "responseH": 1,
+      "resolveH": 8,
+      "availability": 99.9,
+      "hours": "24/7",
+      "escalation": "Duty engineer → service manager",
+      "penaltyPercent": 1,
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      }
+    },
+    {
+      "id": "P3",
+      "ar": "أثر محدود",
+      "en": "Limited function affected",
+      "responseH": 4,
+      "resolveH": 48,
+      "availability": 99.5,
+      "hours": "business hours",
+      "escalation": "Service desk → system specialist",
+      "penaltyPercent": 0,
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      }
+    },
+    {
+      "id": "P4",
+      "ar": "طلب مجدول",
+      "en": "Planned request",
+      "responseH": 8,
+      "resolveH": 120,
+      "availability": 99,
+      "hours": "business hours",
+      "escalation": "Service desk → account lead",
+      "penaltyPercent": 0,
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      }
+    }
+  ],
+  "assumptions": {
+    "batteryYears": {
+      "value": 4,
+      "unit": "years · typical replacement allowance",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "diskYears": {
+      "value": 5,
+      "unit": "years · replacement allowance",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "annualFaultRate": {
+      "value": 2,
+      "unit": "%/year · planning assumption",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    }
+  }
+}

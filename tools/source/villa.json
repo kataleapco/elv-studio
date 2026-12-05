@@ -1,0 +1,295 @@
+{
+  "id": "villa",
+  "ar": "فيلا نموذجية",
+  "en": "Sample villa",
+  "defaults": {
+    "siteM2": {
+      "value": 600,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "areaM2": {
+      "value": 450,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "basements": {
+      "value": 0,
+      "unit": "levels",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "upper": {
+      "value": 2,
+      "unit": "levels above ground (excl. villa annex)",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "keys": {
+      "value": 0,
+      "unit": "keys",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "bedrooms": {
+      "value": 5,
+      "unit": "rooms",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "racks": {
+      "value": 0,
+      "unit": "racks",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "rackKW": {
+      "value": 8,
+      "unit": "kW/rack",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "villas": {
+      "value": 0,
+      "unit": "villas",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "perimeterM": {
+      "value": 0,
+      "unit": "m",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "beds": {
+      "value": 0,
+      "unit": "beds",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "height": {
+      "value": 3,
+      "unit": "m clear",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "hazard": {
+      "value": 0,
+      "unit": "0/1 · hazardous area scope",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    }
+  },
+  "systems": [
+    "Network",
+    "CCTV",
+    "Fire",
+    "Wi-Fi",
+    "Switching",
+    "ACS",
+    "Intrusion",
+    "PA/VA",
+    "IP-PBX",
+    "Intercom",
+    "BMS",
+    "Master Clock",
+    "AV",
+    "CBS",
+    "Earthing",
+    "Lightning",
+    "Smart Home",
+    "MATV/SMATV",
+    "Parking"
+  ],
+  "groups": [
+    {
+      "kind": "ground",
+      "count": 1,
+      "area": 220,
+      "spaces": [
+        {
+          "code": "majlis",
+          "ar": "مجلس رجال",
+          "en": "Majlis",
+          "use": "meeting",
+          "count": 1,
+          "area": 42,
+          "height": null
+        },
+        {
+          "code": "living",
+          "ar": "صالة",
+          "en": "Living room",
+          "use": "living",
+          "count": 1,
+          "area": 44,
+          "height": null
+        },
+        {
+          "code": "kitchen",
+          "ar": "مطبخ",
+          "en": "Kitchen",
+          "use": "service",
+          "count": 1,
+          "area": 22,
+          "height": null
+        },
+        {
+          "code": "bedroom",
+          "ar": "غرفة نوم",
+          "en": "Bedroom",
+          "use": "bedroom",
+          "count": 1,
+          "area": 24,
+          "height": null
+        },
+        {
+          "code": "driver",
+          "ar": "غرفة سائق",
+          "en": "Driver room",
+          "use": "bedroom",
+          "count": 1,
+          "area": 15,
+          "height": null
+        },
+        {
+          "code": "stairs",
+          "ar": "درج ومصعد",
+          "en": "Stairs / lift",
+          "use": "stairs",
+          "count": 1,
+          "area": 20,
+          "height": null
+        },
+        {
+          "code": "mdf",
+          "ar": "غرفة اتصالات رئيسية",
+          "en": "MDF",
+          "use": "telecom",
+          "count": 1,
+          "area": 26,
+          "height": null
+        },
+        {
+          "code": "yard",
+          "ar": "حوش ومدخل سيارات",
+          "en": "Yard / driveway",
+          "use": "outdoor",
+          "count": 1,
+          "area": 120,
+          "height": null
+        }
+      ]
+    },
+    {
+      "kind": "typical",
+      "count": 1,
+      "area": 170,
+      "spaces": [
+        {
+          "code": "bedroom",
+          "ar": "غرفة نوم",
+          "en": "Bedroom",
+          "use": "bedroom",
+          "count": 4,
+          "area": 24,
+          "height": null
+        },
+        {
+          "code": "living",
+          "ar": "صالة",
+          "en": "Living room",
+          "use": "living",
+          "count": 1,
+          "area": 44,
+          "height": null
+        },
+        {
+          "code": "stairs",
+          "ar": "درج ومصعد",
+          "en": "Stairs / lift",
+          "use": "stairs",
+          "count": 1,
+          "area": 20,
+          "height": null
+        }
+      ]
+    },
+    {
+      "kind": "annex",
+      "count": 1,
+      "area": 60,
+      "spaces": [
+        {
+          "code": "maid",
+          "ar": "غرفة خادمة",
+          "en": "Maid room",
+          "use": "bedroom",
+          "count": 1,
+          "area": 15,
+          "height": null
+        },
+        {
+          "code": "utilities",
+          "ar": "غرف خدمات",
+          "en": "Services",
+          "use": "plant",
+          "count": 1,
+          "area": 28,
+          "height": null
+        },
+        {
+          "code": "roof",
+          "ar": "سطح وخدمات",
+          "en": "Roof / services",
+          "use": "roof",
+          "count": 1,
+          "area": 15,
+          "height": null
+        }
+      ]
+    }
+  ],
+  "reference": "Concept template, owner brief and adopted local code require confirmation."
+}

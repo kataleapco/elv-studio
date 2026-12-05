@@ -1,0 +1,807 @@
+[
+  {
+    "id": "Network",
+    "ar": "التمديدات الهيكلية",
+    "en": "Network",
+    "symbol": "RJ45",
+    "description": {
+      "ar": "منفذ نحاسي مع شهادة الرابط",
+      "en": "Copper permanent link and optical backbone"
+    },
+    "reference": "ANSI/TIA-568 / TIA-569",
+    "method": "copper",
+    "category": "unit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 95,
+    "unit": "ea",
+    "acceptance": "Wiremap, length, IL, NEXT, RL, PSACR-F; OLTS for optical links",
+    "steps": "Certify installed permanent link against nominated category; measure optical loss in both directions; record OTDR traces for backbone as specified",
+    "maintenance": "Clean fibre end faces; inspect patch cords and labelling; review utilisation",
+    "interval": 180
+  },
+  {
+    "id": "Switching",
+    "ar": "الشبكة النشطة",
+    "en": "Switching",
+    "symbol": "SWITCH",
+    "description": {
+      "ar": "مبدّل وصول مُدار يدعم PoE",
+      "en": "Managed PoE access switch, 24 ports"
+    },
+    "reference": "IEEE 802.3 / approved network design",
+    "method": "switch",
+    "category": "ea",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 2450,
+    "unit": "ea",
+    "acceptance": "PoE at full operating load; uplink failover and measured throughput",
+    "steps": "Check dual uplinks; verify VLAN segmentation; measure PoE draw at maximum endpoint load and failover recovery",
+    "maintenance": "Back up subscriptions and configurations; inspect optics, ports and utilisation",
+    "interval": 90
+  },
+  {
+    "id": "Wi-Fi",
+    "ar": "الشبكة اللاسلكية",
+    "en": "Wi-Fi",
+    "symbol": "AP",
+    "description": {
+      "ar": "نقطة وصول مدعومة بتغذية PoE",
+      "en": "Managed wireless access point"
+    },
+    "reference": "IEEE 802.11 / project survey criteria",
+    "method": "wifi",
+    "category": "area",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 680,
+    "unit": "ea",
+    "acceptance": "Survey RSSI ≥ −67 dBm and SNR ≥ 25 dB in designed areas (editable project targets)",
+    "steps": "Use agreed client; measure primary and secondary coverage with normal occupancy; log roaming and throughput",
+    "maintenance": "Check channel occupancy and signal levels; verify firmware, guest isolation and rogue AP alerts",
+    "interval": 90
+  },
+  {
+    "id": "CCTV",
+    "ar": "المراقبة بالفيديو",
+    "en": "CCTV",
+    "symbol": "CAM",
+    "description": {
+      "ar": "كاميرا IP بدقة وعدسة قابلة للاختيار",
+      "en": "Fixed IP PoE camera with specified lens"
+    },
+    "reference": "IEC 62676-4 / AHJ retention",
+    "method": "video",
+    "category": "video",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 490,
+    "unit": "ea",
+    "acceptance": "Approved PPM, day/night image, FPS, retention playback, UTC/NTP",
+    "steps": "Place target at farthest point; capture day/night image and PPM; export footage oldest through newest; compare NTP time",
+    "maintenance": "Clean lens; verify IR illumination, storage health, playback and timestamp",
+    "interval": 90
+  },
+  {
+    "id": "ACS",
+    "ar": "التحكم بالدخول",
+    "en": "ACS",
+    "symbol": "ACS",
+    "description": {
+      "ar": "طقم باب مُراقب وسلوك آمن معتمد",
+      "en": "Monitored door set: reader, lock, exit, contact and emergency release as applicable"
+    },
+    "reference": "IEC 60839 / approved egress design",
+    "method": "doors",
+    "category": "access",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 1560,
+    "unit": "ea",
+    "acceptance": "Authorised access; denied access; fail-safe/secure per door and approved fire cause/effect",
+    "steps": "Test grant, deny and held-open events; operate emergency input under witness; verify egress from protected side",
+    "maintenance": "Check lock, REX, contacts, battery and authorised credentials",
+    "interval": 90
+  },
+  {
+    "id": "Intrusion",
+    "ar": "إنذار التسلل",
+    "en": "Intrusion",
+    "symbol": "PIR",
+    "description": {
+      "ar": "كاشف داخلي مع منطقة تخريب",
+      "en": "Monitored intrusion sensor with tamper"
+    },
+    "reference": "IEC 62642 / approved security risk assessment",
+    "method": "zone",
+    "category": "unit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 260,
+    "unit": "ea",
+    "acceptance": "Alarm and tamper records with correct zone; restore without masking faults",
+    "steps": "Arm mapped zones; walk-test each protected field; open a tamper loop and confirm security response",
+    "maintenance": "Walk test; verify battery, tampers, zone names and monitoring notifications",
+    "interval": 90
+  },
+  {
+    "id": "Fire",
+    "ar": "إنذار الحريق المعنون",
+    "en": "Fire",
+    "symbol": "SD",
+    "description": {
+      "ar": "كاشف دخان معنون مع اختيار كواشف خاصة عند الحاجة",
+      "en": "Addressable detector allowance and compatible bases"
+    },
+    "reference": "SBC 801 / NFPA 72 / approved matrix",
+    "method": "fire",
+    "category": "fire",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 175,
+    "unit": "ea",
+    "acceptance": "Locally approved device coverage and audibility; 100% function checks; battery and interfaces witnessed",
+    "steps": "With permits and isolation plan, activate each listed device using approved tool; verify alarms, NAC, matrix, reset and power-failure results",
+    "maintenance": "Review impairment permits; test documented devices per approved schedule and inspect power/fault history",
+    "interval": 30
+  },
+  {
+    "id": "PA/VA",
+    "ar": "النداء والإخلاء الصوتي",
+    "en": "PA/VA",
+    "symbol": "SPK",
+    "description": {
+      "ar": "سماعة موزعة مع استطاعة وقابلية مراقبة حسب النظام",
+      "en": "Distributed speaker with specified tap and monitored line where required"
+    },
+    "reference": "EN 54-16/24 / accepted evacuation design",
+    "method": "voice",
+    "category": "voice",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 155,
+    "unit": "ea",
+    "acceptance": "STI ≥0.50 as project target; emergency priority and line surveillance",
+    "steps": "Measure STI and SPL under agreed noise conditions; test priority override, fault detection and emergency power",
+    "maintenance": "Check lines, amplifier standby channels, message storage and subjective clarity",
+    "interval": 30
+  },
+  {
+    "id": "IPTV",
+    "ar": "التلفزيون عبر الشبكة",
+    "en": "IPTV",
+    "symbol": "STB",
+    "description": {
+      "ar": "نقطة خدمة أو مستقبل IPTV",
+      "en": "IPTV service termination / receiver"
+    },
+    "reference": "Approved IPTV delivery design",
+    "method": "guest",
+    "category": "guest",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 315,
+    "unit": "ea",
+    "acceptance": "Channel selection, picture quality, concurrent streaming and multicast containment",
+    "steps": "Measure representative client jitter and bitrate; validate IGMP group joins and channel changes",
+    "maintenance": "Check multicast counters, entitlement provisioning and stream/clock alarms",
+    "interval": 90
+  },
+  {
+    "id": "MATV/SMATV",
+    "ar": "التلفزيون المشترك",
+    "en": "MATV/SMATV",
+    "symbol": "TV",
+    "description": {
+      "ar": "مأخذ تلفزيوني مع قياس الإشارة",
+      "en": "TV outlet and associated RF distribution"
+    },
+    "reference": "IEC 60728 / operator design",
+    "method": "dwelling",
+    "category": "dwelling",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 130,
+    "unit": "ea",
+    "acceptance": "Outlet level, MER and BER at required channels",
+    "steps": "Measure with calibrated RF meter at near and far outlets; reconcile headend channel plan",
+    "maintenance": "Verify headend, earthing, LNB power and level/BER trend",
+    "interval": 180
+  },
+  {
+    "id": "IP-PBX",
+    "ar": "الهاتف الشبكي",
+    "en": "IP-PBX",
+    "symbol": "PHONE",
+    "description": {
+      "ar": "هاتف IP مع نقل صوت مجزّأ",
+      "en": "IP phone endpoint and voice feature allowance"
+    },
+    "reference": "SIP / approved emergency calling plan",
+    "method": "desk",
+    "category": "desk",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 275,
+    "unit": "ea",
+    "acceptance": "Internal/external calls, transfer, emergency dial and failover",
+    "steps": "Place test calls and verify DTMF, CLI, VLAN, emergency routing and WAN-loss fallback",
+    "maintenance": "Review trunks, dial plan, emergency lookup and call quality trends",
+    "interval": 90
+  },
+  {
+    "id": "Intercom",
+    "ar": "الإنترفون",
+    "en": "Intercom",
+    "symbol": "INTERCOM",
+    "description": {
+      "ar": "محطة باب صوتية/مرئية",
+      "en": "Intercom entrance station with protected release"
+    },
+    "reference": "SIP / approved entry sequence",
+    "method": "entry",
+    "category": "entry",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 420,
+    "unit": "ea",
+    "acceptance": "Call and protected release logged at identified entrance",
+    "steps": "Place calls from each entrance; validate audio/video, release authorisation and failover",
+    "maintenance": "Check microphones, seals, directory and call routing",
+    "interval": 90
+  },
+  {
+    "id": "Nurse Call",
+    "ar": "نداء التمريض",
+    "en": "Nurse Call",
+    "symbol": "NC",
+    "description": {
+      "ar": "محطة سرير مع زر استحمام وفق المخطط",
+      "en": "Patient call station and wet-area pull station as scoped"
+    },
+    "reference": "Approved healthcare clinical specification",
+    "method": "bed",
+    "category": "bed",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 780,
+    "unit": "ea",
+    "acceptance": "Patient priority, nurse annunciation, acknowledged and cancelled only as approved",
+    "steps": "Raise bed, bathroom and emergency calls; test priority queues, annunciation and outage power",
+    "maintenance": "Test representative calls with nurse lead; verify fault and battery logs",
+    "interval": 30
+  },
+  {
+    "id": "GRMS",
+    "ar": "إدارة غرف النزلاء",
+    "en": "GRMS",
+    "symbol": "GRMS",
+    "description": {
+      "ar": "متحكم غرفة مع واجهات الإشغال والتكييف",
+      "en": "Guest room controller with occupancy and HVAC interfaces"
+    },
+    "reference": "Approved room schedule and BMS/GRMS ICD",
+    "method": "guest",
+    "category": "guest",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 970,
+    "unit": "ea",
+    "acceptance": "Approved occupancy, DND, MUR and HVAC set-point sequence",
+    "steps": "Simulate check-in, room occupied, door left open and checkout; verify front desk, room and HVAC traces",
+    "maintenance": "Check actuators, room controller backup and override schedules",
+    "interval": 90
+  },
+  {
+    "id": "Smart Home",
+    "ar": "المنزل الذكي",
+    "en": "Smart Home",
+    "symbol": "SMART",
+    "description": {
+      "ar": "وحدة تحكم غرفة سكنية",
+      "en": "Lighting, scene and dry-contact interface allowance"
+    },
+    "reference": "Approved dwelling control schedule",
+    "method": "dwelling",
+    "category": "dwelling",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 625,
+    "unit": "ea",
+    "acceptance": "Scene, local override and safe recovery with network unavailable",
+    "steps": "Run scene, local manual override and power recovery; verify adopted access privileges",
+    "maintenance": "Inspect local overrides, backup and reliable LAN operation",
+    "interval": 180
+  },
+  {
+    "id": "BMS",
+    "ar": "إدارة المبنى وتكامل الأنظمة",
+    "en": "BMS",
+    "symbol": "SNS",
+    "description": {
+      "ar": "مخصص نقطة مراقبة أو تحكم",
+      "en": "BMS point integration and verification"
+    },
+    "reference": "ASHRAE 135 / approved BACnet and Modbus ICD",
+    "method": "plant",
+    "category": "plant",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 435,
+    "unit": "ea",
+    "acceptance": "Point-to-point mapping, engineering units, trends and alarms",
+    "steps": "Force each approved point; verify local state, units, alarm priority and trend in head-end",
+    "maintenance": "Check sensors, time schedules, loop trends and point mapping",
+    "interval": 90
+  },
+  {
+    "id": "Parking",
+    "ar": "المواقف والحواجز وقراءة اللوحات",
+    "en": "Parking",
+    "symbol": "ANPR",
+    "description": {
+      "ar": "مسار موقف بقارئ لوحة وحاجز وحساس",
+      "en": "ANPR lane, barrier, safety loop and controller allowances"
+    },
+    "reference": "Approved parking/traffic operating plan",
+    "method": "parking",
+    "category": "parking",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 8900,
+    "unit": "ea",
+    "acceptance": "Vehicle recognition, manual fallback, reversal prevention and barrier safety",
+    "steps": "Exercise tailgating, degraded camera, vehicle presence and emergency manual operation",
+    "maintenance": "Clean camera/lens; exercise safety loop and obstruction reversal; check logs",
+    "interval": 90
+  },
+  {
+    "id": "Perimeter",
+    "ar": "حماية المحيط",
+    "en": "Perimeter",
+    "symbol": "PER",
+    "description": {
+      "ar": "حساس منطقة محيطية وتصنيف مقطع",
+      "en": "Monitored perimeter segment sensor"
+    },
+    "reference": "Approved threat assessment and site layout",
+    "method": "perimeter",
+    "category": "perimeter",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 980,
+    "unit": "ea",
+    "acceptance": "Segment identification, alarm verification, tamper and nuisance test",
+    "steps": "Activate each zone under agreed controlled test; confirm camera correlation and secure callback",
+    "maintenance": "Inspect fence, tamper, environmental false alerts and zone boundaries",
+    "interval": 90
+  },
+  {
+    "id": "DAS/IBS",
+    "ar": "تغطية الاتصالات داخل المبنى",
+    "en": "DAS/IBS",
+    "symbol": "DAS",
+    "description": {
+      "ar": "مخصص نقطة هوائي تغطية داخلية",
+      "en": "DAS antenna point and RF distribution allowance"
+    },
+    "reference": "Operator RF design, spectrum and approval",
+    "method": "area",
+    "category": "area",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 510,
+    "unit": "ea",
+    "acceptance": "RSRP, SINR, band/operator and handover against operator survey specification",
+    "steps": "Sweep feeder; measure signal quality and calls on approved frequencies at surveyed points",
+    "maintenance": "Check alarm telemetry, feeder integrity and measured coverage trend",
+    "interval": 180
+  },
+  {
+    "id": "Master Clock",
+    "ar": "الساعة المركزية",
+    "en": "Master Clock",
+    "symbol": "CLK",
+    "description": {
+      "ar": "ساعة شبكية قابلة للمزامنة",
+      "en": "Network-synchronised clock endpoint"
+    },
+    "reference": "Approved NTP time design",
+    "method": "unit",
+    "category": "unit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 220,
+    "unit": "ea",
+    "acceptance": "Clock drift and recovery within owner tolerance",
+    "steps": "Compare local clocks with authority source; interrupt remote source and measure holdover",
+    "maintenance": "Verify NTP source trust, time zones and holdover",
+    "interval": 180
+  },
+  {
+    "id": "AV",
+    "ar": "الصوت والصورة وقاعات الاجتماعات",
+    "en": "AV",
+    "symbol": "AV",
+    "description": {
+      "ar": "طقم صوت وصورة لفراغ متعدد الوسائط",
+      "en": "Meeting/assembly AV terminal and control allowance"
+    },
+    "reference": "Approved acoustic and AV design",
+    "method": "meeting",
+    "category": "meeting",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 5100,
+    "unit": "ea",
+    "acceptance": "Intelligibility, picture, latency, assistive listening where required",
+    "steps": "Run HDMI and wireless source tests; confirm live video, speech coverage and mute privacy",
+    "maintenance": "Verify conferencing, microphones, screens and control macros",
+    "interval": 90
+  },
+  {
+    "id": "DCIM",
+    "ar": "إدارة البنية التحتية لمركز البيانات",
+    "en": "DCIM",
+    "symbol": "DCIM",
+    "description": {
+      "ar": "نقطة مراقبة رف وإدارة أصول",
+      "en": "DCIM rack monitoring point and licence allowance"
+    },
+    "reference": "ANSI/TIA-942-C / approved asset model",
+    "method": "rack",
+    "category": "rack",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 345,
+    "unit": "ea",
+    "acceptance": "Rack inventory reconciled, alarms and trends available at NOC",
+    "steps": "Reconcile rack IDs and meter points; inject threshold event and trace ticket",
+    "maintenance": "Reconcile inventory and energy allocation; test alarm and audit export",
+    "interval": 30
+  },
+  {
+    "id": "EPMS",
+    "ar": "مراقبة منظومة الطاقة",
+    "en": "EPMS",
+    "symbol": "METER",
+    "description": {
+      "ar": "نقطة مراقبة كهربائية قابلة للمعايرة",
+      "en": "Electrical monitoring point and metering integration"
+    },
+    "reference": "Approved electrical metering boundaries",
+    "method": "plant",
+    "category": "plant",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 790,
+    "unit": "ea",
+    "acceptance": "Meter phase/current polarity, engineering units and timestamps verified",
+    "steps": "Compare readings with calibrated instrument; verify event chronology and loss-of-communications warning",
+    "maintenance": "Review meter drift, device health and demand peaks",
+    "interval": 90
+  },
+  {
+    "id": "Leak Detection",
+    "ar": "كشف تسرب السوائل",
+    "en": "Leak Detection",
+    "symbol": "LEAK",
+    "description": {
+      "ar": "منطقة كشف تسرب محددة الموقع",
+      "en": "Leak monitoring zone with locating controller"
+    },
+    "reference": "Approved water risk and routing study",
+    "method": "zone",
+    "category": "unit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 710,
+    "unit": "ea",
+    "acceptance": "Correct leak zone, distance/position and trouble reporting",
+    "steps": "Use manufacturer-approved wet test media at endpoints; verify leak and cable-break trouble",
+    "maintenance": "Inspect routing, reset response and alarm history",
+    "interval": 30
+  },
+  {
+    "id": "VESDA",
+    "ar": "الكشف المبكر بالشفط",
+    "en": "VESDA",
+    "symbol": "ASD",
+    "description": {
+      "ar": "مخصص مسار أخذ عينات هواء مع تصميم المصنع",
+      "en": "Aspirating detection pipe and monitoring allowance"
+    },
+    "reference": "EN 54-20 / listed pipe calculator and AHJ",
+    "method": "zone",
+    "category": "unit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 1950,
+    "unit": "ea",
+    "acceptance": "Approved transport time, normalized flow and alarm threshold witness",
+    "steps": "Record pipe flow with approved installation; measure transport time at remote hole and fault response",
+    "maintenance": "Inspect filters, sampling holes and airflow baseline; review manufacturer test schedule",
+    "interval": 90
+  },
+  {
+    "id": "Environmental",
+    "ar": "مراقبة الظروف البيئية",
+    "en": "Environmental",
+    "symbol": "ENV",
+    "description": {
+      "ar": "حساس حرارة ورطوبة لرف أو صف",
+      "en": "Rack inlet/environment sensor point"
+    },
+    "reference": "ASHRAE TC 9.9 / equipment environmental class",
+    "method": "rack",
+    "category": "rack",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 205,
+    "unit": "ea",
+    "acceptance": "Conditions and probe locations agree with project envelope",
+    "steps": "Compare sensors to calibrated probe; simulate alarm and observe NOC recording",
+    "maintenance": "Verify rack-inlet sensors, trending thresholds and calibrations",
+    "interval": 90
+  },
+  {
+    "id": "Rack/Containment",
+    "ar": "الرفوف واحتواء الممرات",
+    "en": "Rack/Containment",
+    "symbol": "RACK",
+    "description": {
+      "ar": "رف وملحقات احتواء الممر",
+      "en": "Cabinet and aisle containment allowance"
+    },
+    "reference": "ANSI/TIA-942-C / manufacturer installation",
+    "method": "rack",
+    "category": "rack",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 3750,
+    "unit": "ea",
+    "acceptance": "Rack bonding, loading, labels and air bypass inspected",
+    "steps": "Check anchorage, load registers, blanking plates and containment leakage paths",
+    "maintenance": "Check blanking panels, door seals, bonding and floor load registers",
+    "interval": 90
+  },
+  {
+    "id": "Gas Suppression",
+    "ar": "واجهة الإطفاء الغازي",
+    "en": "Gas Suppression",
+    "symbol": "GAS-IF",
+    "description": {
+      "ar": "واجهة مراقبة وإطلاق خاضعة للاعتماد",
+      "en": "Monitored suppression interface allowance"
+    },
+    "reference": "NFPA 2001 / approved releasing equipment and AHJ",
+    "method": "plant",
+    "category": "plant",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 1290,
+    "unit": "ea",
+    "acceptance": "Approved alarm/release interface witnessed with discharge disabled",
+    "steps": "Use formal impairment permit; isolate agent via approved procedure; witness status and interlocks by competent authorised team",
+    "maintenance": "Review panel status; inspect cylinder supervision and approved maintenance records",
+    "interval": 30
+  },
+  {
+    "id": "Industrial Ethernet",
+    "ar": "إيثرنت صناعي",
+    "en": "Industrial Ethernet",
+    "symbol": "IND-SW",
+    "description": {
+      "ar": "عقدة شبكة صناعية معزولة",
+      "en": "Industrial Ethernet switch/interface point"
+    },
+    "reference": "IEC 62443 engineering principles / approved OT design",
+    "method": "industrial",
+    "category": "industrial",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 1280,
+    "unit": "ea",
+    "acceptance": "Measured redundancy, environmental and segregation criteria",
+    "steps": "Exercise link failure under authorised offline setup; record recovery and VLAN separation",
+    "maintenance": "Verify environmental seals, error counts and authorised offline failover procedure",
+    "interval": 90
+  },
+  {
+    "id": "Gas Detection",
+    "ar": "واجهة كشف الغاز",
+    "en": "Gas Detection",
+    "symbol": "GD",
+    "description": {
+      "ar": "نقطة ربط كاشف غاز معتمد",
+      "en": "Gas detection monitored input allowance"
+    },
+    "reference": "Applicable IEC 60079 / approved hazardous-area study",
+    "method": "industrial",
+    "category": "industrial",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 1590,
+    "unit": "ea",
+    "acceptance": "Correct gas alarm, fault and location verified under approved permit",
+    "steps": "Verify sensor certification and perform manufacturer-approved calibration using a competent team",
+    "maintenance": "Review calibration intervals, bump tests, expiry and alarm history",
+    "interval": 30
+  },
+  {
+    "id": "SCADA",
+    "ar": "واجهة المراقبة الصناعية",
+    "en": "SCADA",
+    "symbol": "SCADA",
+    "description": {
+      "ar": "ربط نقطة مراقبة صناعية مع تحديد الصلاحية",
+      "en": "SCADA read-only interface point allowance"
+    },
+    "reference": "Approved OT interface control document",
+    "method": "industrial",
+    "category": "industrial",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 290,
+    "unit": "ea",
+    "acceptance": "Signal scaling, status timestamps and fail-safe loss of communication",
+    "steps": "Verify point mapping in isolated test mode; log quality flags and approved recovery conditions",
+    "maintenance": "Review communications quality, role changes and historian retention",
+    "interval": 90
+  },
+  {
+    "id": "Ex-rated",
+    "ar": "رصد متطلبات الأجهزة للمناطق الخطرة",
+    "en": "Ex-rated",
+    "symbol": "EX",
+    "description": {
+      "ar": "مخصص دراسة واعتماد معدات المنطقة المصنّفة",
+      "en": "Hazardous-area certification review allowance"
+    },
+    "reference": "IEC 60079 / approved hazardous-area classification",
+    "method": "hazard",
+    "category": "hazard",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 460,
+    "unit": "ea",
+    "acceptance": "Zone, equipment protection level and certification independently verified",
+    "steps": "Compare apparatus register and marking against approved classification; inspect glands and documentation before energisation",
+    "maintenance": "Repeat competent-person verification after changes; check certifications, glands and seals",
+    "interval": 180
+  },
+  {
+    "id": "CBS",
+    "ar": "إنارة الطوارئ المركزية",
+    "en": "CBS",
+    "symbol": "CBS",
+    "description": {
+      "ar": "واجهة إشراف دائرة إنارة الطوارئ",
+      "en": "Central battery circuit supervision allowance"
+    },
+    "reference": "Applicable approved emergency lighting/electrical code",
+    "method": "plant",
+    "category": "plant",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 510,
+    "unit": "ea",
+    "acceptance": "Duration and illuminance verified per approved emergency design",
+    "steps": "Simulate approved mains failure; record battery duration and illuminance along egress route",
+    "maintenance": "Inspect load records, automatic-test reports and battery health",
+    "interval": 30
+  },
+  {
+    "id": "Earthing",
+    "ar": "ربط التأريض",
+    "en": "Earthing",
+    "symbol": "BOND",
+    "description": {
+      "ar": "نقطة ربط أرضي ومقياس استمرارية",
+      "en": "Equipotential bonding point and termination"
+    },
+    "reference": "IEC 60364 / project earthing design",
+    "method": "plant",
+    "category": "plant",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 195,
+    "unit": "ea",
+    "acceptance": "Continuity and resistance meet approved electrical design limits",
+    "steps": "Measure bonding continuity with calibrated meter; record each rack and busbar point",
+    "maintenance": "Inspect connections, corrosion and labelled routes",
+    "interval": 180
+  },
+  {
+    "id": "Lightning",
+    "ar": "الحماية من الصواعق",
+    "en": "Lightning",
+    "symbol": "SPD",
+    "description": {
+      "ar": "واجهة مراجعة الحماية من الارتفاعات العابرة",
+      "en": "SPD condition point and protection coordination review"
+    },
+    "reference": "IEC 62305 / Syrian 2017 source requires verification",
+    "method": "roof",
+    "category": "roof",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "price": 365,
+    "unit": "ea",
+    "acceptance": "Continuity, SPD status and records against approved lightning study",
+    "steps": "Verify bonding, visual condition and coordination from approved drawings; log measured continuity",
+    "maintenance": "Inspect after known strike or building change; review SPD indicators and earth records",
+    "interval": 180
+  }
+]

@@ -1,0 +1,273 @@
+{
+  "id": "factory",
+  "ar": "مصنع نموذجي",
+  "en": "Sample industrial plant",
+  "defaults": {
+    "siteM2": {
+      "value": 24500,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "areaM2": {
+      "value": 12300,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "basements": {
+      "value": 0,
+      "unit": "levels",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "upper": {
+      "value": 1,
+      "unit": "levels above ground (excl. villa annex)",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "keys": {
+      "value": 0,
+      "unit": "keys",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "bedrooms": {
+      "value": 0,
+      "unit": "rooms",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "racks": {
+      "value": 0,
+      "unit": "racks",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "rackKW": {
+      "value": 8,
+      "unit": "kW/rack",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "villas": {
+      "value": 0,
+      "unit": "villas",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "perimeterM": {
+      "value": 1600,
+      "unit": "m",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "beds": {
+      "value": 0,
+      "unit": "beds",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "height": {
+      "value": 7,
+      "unit": "m clear",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "hazard": {
+      "value": 0,
+      "unit": "0/1 · hazardous area scope",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    }
+  },
+  "systems": [
+    "Network",
+    "CCTV",
+    "Fire",
+    "Wi-Fi",
+    "Switching",
+    "ACS",
+    "Intrusion",
+    "PA/VA",
+    "IP-PBX",
+    "Intercom",
+    "BMS",
+    "Master Clock",
+    "AV",
+    "CBS",
+    "Earthing",
+    "Lightning",
+    "Industrial Ethernet",
+    "Gas Detection",
+    "SCADA",
+    "Ex-rated",
+    "Perimeter",
+    "Parking"
+  ],
+  "groups": [
+    {
+      "kind": "ground",
+      "count": 1,
+      "area": 11900,
+      "spaces": [
+        {
+          "code": "factory",
+          "ar": "صالة إنتاج",
+          "en": "Production hall",
+          "use": "industrial",
+          "count": 1,
+          "area": 10000,
+          "height": null
+        },
+        {
+          "code": "warehouse",
+          "ar": "مستودع",
+          "en": "Warehouse",
+          "use": "warehouse",
+          "count": 1,
+          "area": 1500,
+          "height": null
+        },
+        {
+          "code": "office",
+          "ar": "مكاتب",
+          "en": "Open offices",
+          "use": "office",
+          "count": 1,
+          "area": 400,
+          "height": null
+        },
+        {
+          "code": "loading",
+          "ar": "رصيف تحميل",
+          "en": "Loading dock",
+          "use": "loading",
+          "count": 1,
+          "area": 255,
+          "height": null
+        },
+        {
+          "code": "serviceGate",
+          "ar": "بوابة خدمات",
+          "en": "Service gate",
+          "use": "entry",
+          "count": 1,
+          "area": 35,
+          "height": null
+        },
+        {
+          "code": "mdf",
+          "ar": "غرفة اتصالات رئيسية",
+          "en": "MDF",
+          "use": "telecom",
+          "count": 1,
+          "area": 26,
+          "height": null
+        },
+        {
+          "code": "hazard",
+          "ar": "منطقة دراسة تصنيف الخطر",
+          "en": "Hazardous-area review zone",
+          "use": "hazard",
+          "count": 1,
+          "area": 80,
+          "height": null
+        }
+      ]
+    },
+    {
+      "kind": "typical",
+      "count": 1,
+      "area": 400,
+      "spaces": [
+        {
+          "code": "office",
+          "ar": "مكاتب",
+          "en": "Open offices",
+          "use": "office",
+          "count": 1,
+          "area": 220,
+          "height": null
+        },
+        {
+          "code": "meeting",
+          "ar": "غرفة اجتماعات",
+          "en": "Meeting room",
+          "use": "meeting",
+          "count": 1,
+          "area": 42,
+          "height": null
+        },
+        {
+          "code": "utilities",
+          "ar": "غرف خدمات",
+          "en": "Services",
+          "use": "plant",
+          "count": 1,
+          "area": 28,
+          "height": null
+        },
+        {
+          "code": "idf",
+          "ar": "غرفة اتصالات فرعية",
+          "en": "IDF",
+          "use": "telecom",
+          "count": 1,
+          "area": 12,
+          "height": null
+        },
+        {
+          "code": "stairs",
+          "ar": "درج ومصعد",
+          "en": "Stairs / lift",
+          "use": "stairs",
+          "count": 1,
+          "area": 20,
+          "height": null
+        }
+      ]
+    }
+  ],
+  "reference": "Production layout, hazard classification and operational restrictions require independent discipline review."
+}

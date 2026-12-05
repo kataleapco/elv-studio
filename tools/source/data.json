@@ -1,0 +1,304 @@
+{
+  "id": "data",
+  "ar": "مركز بيانات · هدف Rated-3",
+  "en": "Data centre · Rated-3 target",
+  "defaults": {
+    "siteM2": {
+      "value": 4000,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "areaM2": {
+      "value": 3000,
+      "unit": "m²",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "basements": {
+      "value": 0,
+      "unit": "levels",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "upper": {
+      "value": 1,
+      "unit": "levels above ground (excl. villa annex)",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "keys": {
+      "value": 0,
+      "unit": "keys",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "bedrooms": {
+      "value": 0,
+      "unit": "rooms",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "racks": {
+      "value": 200,
+      "unit": "racks",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "rackKW": {
+      "value": 8,
+      "unit": "kW/rack",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "villas": {
+      "value": 0,
+      "unit": "villas",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "perimeterM": {
+      "value": 450,
+      "unit": "m",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "beds": {
+      "value": 0,
+      "unit": "beds",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "height": {
+      "value": 4.2,
+      "unit": "m clear",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    },
+    "hazard": {
+      "value": 0,
+      "unit": "0/1 · hazardous area scope",
+      "source": {
+        "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+        "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+      },
+      "editable": true
+    }
+  },
+  "systems": [
+    "Network",
+    "CCTV",
+    "Fire",
+    "Wi-Fi",
+    "Switching",
+    "ACS",
+    "Intrusion",
+    "PA/VA",
+    "IP-PBX",
+    "Intercom",
+    "BMS",
+    "Master Clock",
+    "AV",
+    "CBS",
+    "Earthing",
+    "Lightning",
+    "DCIM",
+    "EPMS",
+    "Leak Detection",
+    "VESDA",
+    "Environmental",
+    "Rack/Containment",
+    "Gas Suppression",
+    "Perimeter",
+    "Parking",
+    "DAS/IBS"
+  ],
+  "groups": [
+    {
+      "kind": "ground",
+      "count": 1,
+      "area": 1700,
+      "spaces": [
+        {
+          "code": "white",
+          "ar": "قاعة بيانات",
+          "en": "White Space",
+          "use": "rack",
+          "count": 1,
+          "area": 1000,
+          "height": null
+        },
+        {
+          "code": "mmr",
+          "ar": "غرفة تقاطع اتصال",
+          "en": "Meet-Me Room",
+          "use": "telecom",
+          "count": 2,
+          "area": 80,
+          "height": null
+        },
+        {
+          "code": "noc",
+          "ar": "مركز عمليات",
+          "en": "NOC",
+          "use": "office",
+          "count": 1,
+          "area": 100,
+          "height": null
+        },
+        {
+          "code": "gas",
+          "ar": "غرفة إطفاء غازي",
+          "en": "Gas system room",
+          "use": "plant",
+          "count": 1,
+          "area": 70,
+          "height": null
+        },
+        {
+          "code": "security",
+          "ar": "غرفة تحكم أمني",
+          "en": "Security centre",
+          "use": "telecom",
+          "count": 1,
+          "area": 40,
+          "height": null
+        },
+        {
+          "code": "mdf",
+          "ar": "غرفة اتصالات رئيسية",
+          "en": "MDF",
+          "use": "telecom",
+          "count": 1,
+          "area": 26,
+          "height": null
+        },
+        {
+          "code": "mantrap",
+          "ar": "مصيدة دخول",
+          "en": "Mantrap",
+          "use": "entry",
+          "count": 1,
+          "area": 35,
+          "height": null
+        },
+        {
+          "code": "stairs",
+          "ar": "درج ومصعد",
+          "en": "Stairs / lift",
+          "use": "stairs",
+          "count": 1,
+          "area": 20,
+          "height": null
+        }
+      ]
+    },
+    {
+      "kind": "typical",
+      "count": 1,
+      "area": 1300,
+      "spaces": [
+        {
+          "code": "ups",
+          "ar": "غرفة UPS",
+          "en": "UPS room",
+          "use": "plant",
+          "count": 2,
+          "area": 115,
+          "height": null
+        },
+        {
+          "code": "battery",
+          "ar": "غرفة بطاريات",
+          "en": "Battery room",
+          "use": "plant",
+          "count": 2,
+          "area": 95,
+          "height": null
+        },
+        {
+          "code": "utilities",
+          "ar": "غرف خدمات",
+          "en": "Services",
+          "use": "plant",
+          "count": 4,
+          "area": 28,
+          "height": null
+        },
+        {
+          "code": "idf",
+          "ar": "غرفة اتصالات فرعية",
+          "en": "IDF",
+          "use": "telecom",
+          "count": 2,
+          "area": 12,
+          "height": null
+        },
+        {
+          "code": "office",
+          "ar": "مكاتب",
+          "en": "Open offices",
+          "use": "office",
+          "count": 1,
+          "area": 320,
+          "height": null
+        },
+        {
+          "code": "stairs",
+          "ar": "درج ومصعد",
+          "en": "Stairs / lift",
+          "use": "stairs",
+          "count": 1,
+          "area": 20,
+          "height": null
+        },
+        {
+          "code": "meeting",
+          "ar": "غرفة اجتماعات",
+          "en": "Meeting room",
+          "use": "meeting",
+          "count": 1,
+          "area": 42,
+          "height": null
+        }
+      ]
+    }
+  ],
+  "reference": "ANSI/TIA-942-C Rated-3 is a target; Uptime Tier III is a separate certification."
+}

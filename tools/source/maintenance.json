@@ -1,0 +1,422 @@
+{
+  "Network": {
+    "task": "Clean fibre end faces; inspect patch cords and labelling; review utilisation",
+    "everyDays": 180,
+    "expected": "Wiremap, length, IL, NEXT, RL, PSACR-F; OLTS for optical links",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Switching": {
+    "task": "Back up subscriptions and configurations; inspect optics, ports and utilisation",
+    "everyDays": 90,
+    "expected": "PoE at full operating load; uplink failover and measured throughput",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Wi-Fi": {
+    "task": "Check channel occupancy and signal levels; verify firmware, guest isolation and rogue AP alerts",
+    "everyDays": 90,
+    "expected": "Survey RSSI ≥ −67 dBm and SNR ≥ 25 dB in designed areas (editable project targets)",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "CCTV": {
+    "task": "Clean lens; verify IR illumination, storage health, playback and timestamp",
+    "everyDays": 90,
+    "expected": "Approved PPM, day/night image, FPS, retention playback, UTC/NTP",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "ACS": {
+    "task": "Check lock, REX, contacts, battery and authorised credentials",
+    "everyDays": 90,
+    "expected": "Authorised access; denied access; fail-safe/secure per door and approved fire cause/effect",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Intrusion": {
+    "task": "Walk test; verify battery, tampers, zone names and monitoring notifications",
+    "everyDays": 90,
+    "expected": "Alarm and tamper records with correct zone; restore without masking faults",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Fire": {
+    "task": "Review impairment permits; test documented devices per approved schedule and inspect power/fault history",
+    "everyDays": 30,
+    "expected": "Locally approved device coverage and audibility; 100% function checks; battery and interfaces witnessed",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "PA/VA": {
+    "task": "Check lines, amplifier standby channels, message storage and subjective clarity",
+    "everyDays": 30,
+    "expected": "STI ≥0.50 as project target; emergency priority and line surveillance",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "IPTV": {
+    "task": "Check multicast counters, entitlement provisioning and stream/clock alarms",
+    "everyDays": 90,
+    "expected": "Channel selection, picture quality, concurrent streaming and multicast containment",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "MATV/SMATV": {
+    "task": "Verify headend, earthing, LNB power and level/BER trend",
+    "everyDays": 180,
+    "expected": "Outlet level, MER and BER at required channels",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "IP-PBX": {
+    "task": "Review trunks, dial plan, emergency lookup and call quality trends",
+    "everyDays": 90,
+    "expected": "Internal/external calls, transfer, emergency dial and failover",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Intercom": {
+    "task": "Check microphones, seals, directory and call routing",
+    "everyDays": 90,
+    "expected": "Call and protected release logged at identified entrance",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Nurse Call": {
+    "task": "Test representative calls with nurse lead; verify fault and battery logs",
+    "everyDays": 30,
+    "expected": "Patient priority, nurse annunciation, acknowledged and cancelled only as approved",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "GRMS": {
+    "task": "Check actuators, room controller backup and override schedules",
+    "everyDays": 90,
+    "expected": "Approved occupancy, DND, MUR and HVAC set-point sequence",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Smart Home": {
+    "task": "Inspect local overrides, backup and reliable LAN operation",
+    "everyDays": 180,
+    "expected": "Scene, local override and safe recovery with network unavailable",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "BMS": {
+    "task": "Check sensors, time schedules, loop trends and point mapping",
+    "everyDays": 90,
+    "expected": "Point-to-point mapping, engineering units, trends and alarms",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Parking": {
+    "task": "Clean camera/lens; exercise safety loop and obstruction reversal; check logs",
+    "everyDays": 90,
+    "expected": "Vehicle recognition, manual fallback, reversal prevention and barrier safety",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Perimeter": {
+    "task": "Inspect fence, tamper, environmental false alerts and zone boundaries",
+    "everyDays": 90,
+    "expected": "Segment identification, alarm verification, tamper and nuisance test",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "DAS/IBS": {
+    "task": "Check alarm telemetry, feeder integrity and measured coverage trend",
+    "everyDays": 180,
+    "expected": "RSRP, SINR, band/operator and handover against operator survey specification",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Master Clock": {
+    "task": "Verify NTP source trust, time zones and holdover",
+    "everyDays": 180,
+    "expected": "Clock drift and recovery within owner tolerance",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "AV": {
+    "task": "Verify conferencing, microphones, screens and control macros",
+    "everyDays": 90,
+    "expected": "Intelligibility, picture, latency, assistive listening where required",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "DCIM": {
+    "task": "Reconcile inventory and energy allocation; test alarm and audit export",
+    "everyDays": 30,
+    "expected": "Rack inventory reconciled, alarms and trends available at NOC",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "EPMS": {
+    "task": "Review meter drift, device health and demand peaks",
+    "everyDays": 90,
+    "expected": "Meter phase/current polarity, engineering units and timestamps verified",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Leak Detection": {
+    "task": "Inspect routing, reset response and alarm history",
+    "everyDays": 30,
+    "expected": "Correct leak zone, distance/position and trouble reporting",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "VESDA": {
+    "task": "Inspect filters, sampling holes and airflow baseline; review manufacturer test schedule",
+    "everyDays": 90,
+    "expected": "Approved transport time, normalized flow and alarm threshold witness",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Environmental": {
+    "task": "Verify rack-inlet sensors, trending thresholds and calibrations",
+    "everyDays": 90,
+    "expected": "Conditions and probe locations agree with project envelope",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Rack/Containment": {
+    "task": "Check blanking panels, door seals, bonding and floor load registers",
+    "everyDays": 90,
+    "expected": "Rack bonding, loading, labels and air bypass inspected",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Gas Suppression": {
+    "task": "Review panel status; inspect cylinder supervision and approved maintenance records",
+    "everyDays": 30,
+    "expected": "Approved alarm/release interface witnessed with discharge disabled",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Industrial Ethernet": {
+    "task": "Verify environmental seals, error counts and authorised offline failover procedure",
+    "everyDays": 90,
+    "expected": "Measured redundancy, environmental and segregation criteria",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Gas Detection": {
+    "task": "Review calibration intervals, bump tests, expiry and alarm history",
+    "everyDays": 30,
+    "expected": "Correct gas alarm, fault and location verified under approved permit",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "SCADA": {
+    "task": "Review communications quality, role changes and historian retention",
+    "everyDays": 90,
+    "expected": "Signal scaling, status timestamps and fail-safe loss of communication",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Ex-rated": {
+    "task": "Repeat competent-person verification after changes; check certifications, glands and seals",
+    "everyDays": 180,
+    "expected": "Zone, equipment protection level and certification independently verified",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "CBS": {
+    "task": "Inspect load records, automatic-test reports and battery health",
+    "everyDays": 30,
+    "expected": "Duration and illuminance verified per approved emergency design",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Earthing": {
+    "task": "Inspect connections, corrosion and labelled routes",
+    "everyDays": 180,
+    "expected": "Continuity and resistance meet approved electrical design limits",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  },
+  "Lightning": {
+    "task": "Inspect after known strike or building change; review SPD indicators and earth records",
+    "everyDays": 180,
+    "expected": "Continuity, SPD status and records against approved lightning study",
+    "source": {
+      "ar": "كتاليب، افتراض تخطيط مفاهيمي v1.0.0، قابل للتعديل من الاستشاري",
+      "en": "Kataleap concept allowance v1.0.0 · editable by the consultant"
+    },
+    "owner": "System maintainer",
+    "tools": "Calibrated system-specific kit and manufacturer diagnostics",
+    "minutes": 45
+  }
+}

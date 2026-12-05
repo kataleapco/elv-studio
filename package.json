@@ -1,0 +1,14 @@
+{
+  "name": "kataleap-elv-studio",
+  "version": "2.1.0",
+  "private": true,
+  "author": "KataLeap",
+  "license": "UNLICENSED",
+  "description": "KataLeap ELV Studio — ELV/low-current systems design, simulation, BOQ, testing and maintenance. Zero dependencies.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/calc.test.cjs tests/design.test.cjs tests/qa.test.cjs && node tests/nlu-eval.cjs && node tests/nlu-holdout.cjs",
+    "build-data": "node tools/build-data.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

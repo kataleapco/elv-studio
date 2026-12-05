@@ -1,0 +1,177 @@
+{
+  "Network": {
+    "acceptance": "Wiremap, length, IL, NEXT, RL, PSACR-F; OLTS for optical links",
+    "procedure": "Certify installed permanent link against nominated category; measure optical loss in both directions; record OTDR traces for backbone as specified",
+    "reference": "ANSI/TIA-568 / TIA-569"
+  },
+  "Switching": {
+    "acceptance": "PoE at full operating load; uplink failover and measured throughput",
+    "procedure": "Check dual uplinks; verify VLAN segmentation; measure PoE draw at maximum endpoint load and failover recovery",
+    "reference": "IEEE 802.3 / approved network design"
+  },
+  "Wi-Fi": {
+    "acceptance": "Survey RSSI ≥ −67 dBm and SNR ≥ 25 dB in designed areas (editable project targets)",
+    "procedure": "Use agreed client; measure primary and secondary coverage with normal occupancy; log roaming and throughput",
+    "reference": "IEEE 802.11 / project survey criteria"
+  },
+  "CCTV": {
+    "acceptance": "Approved PPM, day/night image, FPS, retention playback, UTC/NTP",
+    "procedure": "Place target at farthest point; capture day/night image and PPM; export footage oldest through newest; compare NTP time",
+    "reference": "IEC 62676-4 / AHJ retention"
+  },
+  "ACS": {
+    "acceptance": "Authorised access; denied access; fail-safe/secure per door and approved fire cause/effect",
+    "procedure": "Test grant, deny and held-open events; operate emergency input under witness; verify egress from protected side",
+    "reference": "IEC 60839 / approved egress design"
+  },
+  "Intrusion": {
+    "acceptance": "Alarm and tamper records with correct zone; restore without masking faults",
+    "procedure": "Arm mapped zones; walk-test each protected field; open a tamper loop and confirm security response",
+    "reference": "IEC 62642 / approved security risk assessment"
+  },
+  "Fire": {
+    "acceptance": "Locally approved device coverage and audibility; 100% function checks; battery and interfaces witnessed",
+    "procedure": "With permits and isolation plan, activate each listed device using approved tool; verify alarms, NAC, matrix, reset and power-failure results",
+    "reference": "SBC 801 / NFPA 72 / approved matrix"
+  },
+  "PA/VA": {
+    "acceptance": "STI ≥0.50 as project target; emergency priority and line surveillance",
+    "procedure": "Measure STI and SPL under agreed noise conditions; test priority override, fault detection and emergency power",
+    "reference": "EN 54-16/24 / accepted evacuation design"
+  },
+  "IPTV": {
+    "acceptance": "Channel selection, picture quality, concurrent streaming and multicast containment",
+    "procedure": "Measure representative client jitter and bitrate; validate IGMP group joins and channel changes",
+    "reference": "Approved IPTV delivery design"
+  },
+  "MATV/SMATV": {
+    "acceptance": "Outlet level, MER and BER at required channels",
+    "procedure": "Measure with calibrated RF meter at near and far outlets; reconcile headend channel plan",
+    "reference": "IEC 60728 / operator design"
+  },
+  "IP-PBX": {
+    "acceptance": "Internal/external calls, transfer, emergency dial and failover",
+    "procedure": "Place test calls and verify DTMF, CLI, VLAN, emergency routing and WAN-loss fallback",
+    "reference": "SIP / approved emergency calling plan"
+  },
+  "Intercom": {
+    "acceptance": "Call and protected release logged at identified entrance",
+    "procedure": "Place calls from each entrance; validate audio/video, release authorisation and failover",
+    "reference": "SIP / approved entry sequence"
+  },
+  "Nurse Call": {
+    "acceptance": "Patient priority, nurse annunciation, acknowledged and cancelled only as approved",
+    "procedure": "Raise bed, bathroom and emergency calls; test priority queues, annunciation and outage power",
+    "reference": "Approved healthcare clinical specification"
+  },
+  "GRMS": {
+    "acceptance": "Approved occupancy, DND, MUR and HVAC set-point sequence",
+    "procedure": "Simulate check-in, room occupied, door left open and checkout; verify front desk, room and HVAC traces",
+    "reference": "Approved room schedule and BMS/GRMS ICD"
+  },
+  "Smart Home": {
+    "acceptance": "Scene, local override and safe recovery with network unavailable",
+    "procedure": "Run scene, local manual override and power recovery; verify adopted access privileges",
+    "reference": "Approved dwelling control schedule"
+  },
+  "BMS": {
+    "acceptance": "Point-to-point mapping, engineering units, trends and alarms",
+    "procedure": "Force each approved point; verify local state, units, alarm priority and trend in head-end",
+    "reference": "ASHRAE 135 / approved BACnet and Modbus ICD"
+  },
+  "Parking": {
+    "acceptance": "Vehicle recognition, manual fallback, reversal prevention and barrier safety",
+    "procedure": "Exercise tailgating, degraded camera, vehicle presence and emergency manual operation",
+    "reference": "Approved parking/traffic operating plan"
+  },
+  "Perimeter": {
+    "acceptance": "Segment identification, alarm verification, tamper and nuisance test",
+    "procedure": "Activate each zone under agreed controlled test; confirm camera correlation and secure callback",
+    "reference": "Approved threat assessment and site layout"
+  },
+  "DAS/IBS": {
+    "acceptance": "RSRP, SINR, band/operator and handover against operator survey specification",
+    "procedure": "Sweep feeder; measure signal quality and calls on approved frequencies at surveyed points",
+    "reference": "Operator RF design, spectrum and approval"
+  },
+  "Master Clock": {
+    "acceptance": "Clock drift and recovery within owner tolerance",
+    "procedure": "Compare local clocks with authority source; interrupt remote source and measure holdover",
+    "reference": "Approved NTP time design"
+  },
+  "AV": {
+    "acceptance": "Intelligibility, picture, latency, assistive listening where required",
+    "procedure": "Run HDMI and wireless source tests; confirm live video, speech coverage and mute privacy",
+    "reference": "Approved acoustic and AV design"
+  },
+  "DCIM": {
+    "acceptance": "Rack inventory reconciled, alarms and trends available at NOC",
+    "procedure": "Reconcile rack IDs and meter points; inject threshold event and trace ticket",
+    "reference": "ANSI/TIA-942-C / approved asset model"
+  },
+  "EPMS": {
+    "acceptance": "Meter phase/current polarity, engineering units and timestamps verified",
+    "procedure": "Compare readings with calibrated instrument; verify event chronology and loss-of-communications warning",
+    "reference": "Approved electrical metering boundaries"
+  },
+  "Leak Detection": {
+    "acceptance": "Correct leak zone, distance/position and trouble reporting",
+    "procedure": "Use manufacturer-approved wet test media at endpoints; verify leak and cable-break trouble",
+    "reference": "Approved water risk and routing study"
+  },
+  "VESDA": {
+    "acceptance": "Approved transport time, normalized flow and alarm threshold witness",
+    "procedure": "Record pipe flow with approved installation; measure transport time at remote hole and fault response",
+    "reference": "EN 54-20 / listed pipe calculator and AHJ"
+  },
+  "Environmental": {
+    "acceptance": "Conditions and probe locations agree with project envelope",
+    "procedure": "Compare sensors to calibrated probe; simulate alarm and observe NOC recording",
+    "reference": "ASHRAE TC 9.9 / equipment environmental class"
+  },
+  "Rack/Containment": {
+    "acceptance": "Rack bonding, loading, labels and air bypass inspected",
+    "procedure": "Check anchorage, load registers, blanking plates and containment leakage paths",
+    "reference": "ANSI/TIA-942-C / manufacturer installation"
+  },
+  "Gas Suppression": {
+    "acceptance": "Approved alarm/release interface witnessed with discharge disabled",
+    "procedure": "Use formal impairment permit; isolate agent via approved procedure; witness status and interlocks by competent authorised team",
+    "reference": "NFPA 2001 / approved releasing equipment and AHJ"
+  },
+  "Industrial Ethernet": {
+    "acceptance": "Measured redundancy, environmental and segregation criteria",
+    "procedure": "Exercise link failure under authorised offline setup; record recovery and VLAN separation",
+    "reference": "IEC 62443 engineering principles / approved OT design"
+  },
+  "Gas Detection": {
+    "acceptance": "Correct gas alarm, fault and location verified under approved permit",
+    "procedure": "Verify sensor certification and perform manufacturer-approved calibration using a competent team",
+    "reference": "Applicable IEC 60079 / approved hazardous-area study"
+  },
+  "SCADA": {
+    "acceptance": "Signal scaling, status timestamps and fail-safe loss of communication",
+    "procedure": "Verify point mapping in isolated test mode; log quality flags and approved recovery conditions",
+    "reference": "Approved OT interface control document"
+  },
+  "Ex-rated": {
+    "acceptance": "Zone, equipment protection level and certification independently verified",
+    "procedure": "Compare apparatus register and marking against approved classification; inspect glands and documentation before energisation",
+    "reference": "IEC 60079 / approved hazardous-area classification"
+  },
+  "CBS": {
+    "acceptance": "Duration and illuminance verified per approved emergency design",
+    "procedure": "Simulate approved mains failure; record battery duration and illuminance along egress route",
+    "reference": "Applicable approved emergency lighting/electrical code"
+  },
+  "Earthing": {
+    "acceptance": "Continuity and resistance meet approved electrical design limits",
+    "procedure": "Measure bonding continuity with calibrated meter; record each rack and busbar point",
+    "reference": "IEC 60364 / project earthing design"
+  },
+  "Lightning": {
+    "acceptance": "Continuity, SPD status and records against approved lightning study",
+    "procedure": "Verify bonding, visual condition and coordination from approved drawings; log measured continuity",
+    "reference": "IEC 62305 / Syrian 2017 source requires verification"
+  }
+}

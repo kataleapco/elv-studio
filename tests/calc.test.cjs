@@ -1,0 +1,16 @@
+const test = require('node:test'); const assert = require('node:assert');
+const KL = require('./load.cjs'); const C = KL.calc;
+const near = (a, b, tol = 0.01) => assert.ok(Math.abs(a - b) <= tol, `${a} ≈ ${b}`);
+test('1 storage 100 cams × 4 Mbps × 30 d = 129.6 TB raw', () => { const r = C.storage(100, 4, 30, 1, 0.1); near(r.rawTB, 129.6); near(r.reqTB, 142.56); assert.equal(r.diskTB, 16); assert.equal(r.capTB, 160); });
+test('2 FOV 1920 px, 90°, 10 m → 20 m, 96 PPM Observe', () => { const r = C.fov(10, 90, 1920); near(r.width, 20); near(r.ppm, 96); assert.equal(r.cls.en, 'Observe'); });
+test('3 battery 0.5 A / 3 A / 5 min × 1.2 = 14.7 Ah → 17 Ah', () => { const r = C.battery(0.5, 3, 5, 24, 1.2); near(r.ah, 14.7); assert.equal(r.sel, 17); });
+test('4 PoE 20 × class 3 × 1.2 = 369.6 W', () => { const r = C.poe([{ n: 20, cls: 3 }], 0.2); near(r.budgetW, 369.6); assert.equal(r.switchW, 370); });
+test('5 heat 10 kW = 34,121 BTU/h = 2.84 TR', () => { const r = C.heat(10000); near(r.btu, 34121.4, 0.5); near(r.tr, 2.84, 0.005); });
+test('6 NAC 2 A, 150 m, 12.1 Ω/km → 7.26 V (30%) fail', () => { const r = C.vdrop(2, 150, 12.1, 24, 16); near(r.drop, 7.26); near(r.pct, 30.25); assert.equal(r.pass, false); });
+test('7 Wi-Fi 2000 m², 150 users → 14 AP', () => { const r = C.wifi(2000, 150, 150, 30); assert.equal(r.n, 14); });
+test('8 SPL 90 dB, 3 W, 3 m → 85.2 dB', () => { near(C.spl(90, 3, 3).spl, 85.23, 0.01); });
+test('9 cable 24 outlets × 45 m → 4 reels', () => { const r = C.cable(24, 45, 0.1); near(r.per, 49.5); assert.equal(r.runs, 6); assert.equal(r.reels, 4); });
+test('10 UPS 6 kW, 25%, PF 0.9 → 8.33 kVA → 10 kVA', () => { const r = C.ups(6, 0.25, 0.9); near(r.kva, 8.33); assert.equal(r.sel, 10); });
+test('11 detector grid 20 × 15 m, 9.1 m → 6', () => { assert.equal(C.detectorGrid(20, 15, 9.1).n, 6); });
+test('12 fibre 2 km SM → 3.4 dB', () => { near(C.fiberLoss(2, 0.35, 2, 4).budget, 3.4); });
+test('13 data centre 200 × 8 kW, PUE 1.5 → 2400 kW, ≈455 TR', () => { const r = C.dcPower(200, 8, 1.5); assert.equal(r.facilityKW, 2400); near(r.coolingTR, 455, 0.5); });

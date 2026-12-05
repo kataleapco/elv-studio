@@ -1,0 +1,11 @@
+KataLeap ELV Studio
+Copyright (c) 2026 KataLeap. All rights reserved.
+جميع الحقوق محفوظة لـ KataLeap.
+
+This software and its source code are proprietary. No part may be copied, modified,
+distributed or used to build a competing product without written permission from KataLeap.
+
+Third-party content keeps its own licence:
+- Building photographs in assets/photos are from Wikimedia Commons under the
+  Creative Commons licences listed in assets/photos/CREDITS.md.
+- IBM Plex fonts are loaded from Google Fonts under the SIL Open Font License.
